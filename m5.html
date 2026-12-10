@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>M5. Cajas y celular · Practixia</title><link rel="stylesheet" href="assets/estilos.css"></head>
+<body data-m="m5"><header><a href="index.html"><b>Practi<span>x</span>ia</b></a><a href="index.html">Curso de páginas web</a></header>
+<nav class="mod" aria-label="Módulos"><a href="m0.html">M0</a><a href="m1.html">M1</a><a href="m2.html">M2</a><a href="m3.html">M3</a><a href="m4.html">M4</a><a href="m5.html" class=on>M5</a><a href="m6.html">M6</a><a href="m7.html">M7</a><a href="m8.html">M8</a><a href="m9.html">M9</a><a href="m10.html">M10</a><a href="m11.html">M11</a></nav>
+<main>
+<h1>M5. Cajas y celular</h1>
+<h2>Contexto</h2>
+<p><strong>Actores:</strong> tú, tu IA y tu visitante, que quizá use un celular.</p>
+<p><strong>Dónde ocurre:</strong> en tu maqueta, en pantalla grande y pequeña.</p>
+<p><strong>Condiciones existentes:</strong> ya reconoces las partes de una página.</p>
+<h2>Fundamento</h2>
+<p>Una página son cajas dentro de cajas. Si las nombras, las puedes mover.</p>
+<h2>Desarrollo</h2>
+<h3>1. Cada caja</h3>
+<p>De adentro hacia afuera:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Capa</th>
+<th>Qué es</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Contenido</td>
+<td>El texto o la imagen</td>
+</tr>
+<tr>
+<td>padding</td>
+<td>Espacio de adentro, entre el contenido y el borde</td>
+</tr>
+<tr>
+<td>border</td>
+<td>El borde</td>
+</tr>
+<tr>
+<td>margin</td>
+<td>Espacio de afuera, entre esta caja y las demás</td>
+</tr>
+</tbody>
+</table></div>
+<h3>2. Cómo pedirlo</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Quieres</th>
+<th>Pide</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Que el texto no toque el borde</td>
+<td>«Más padding en las tarjetas»</td>
+</tr>
+<tr>
+<td>Separar una tarjeta de otra</td>
+<td>«Más margin entre las tarjetas»</td>
+</tr>
+<tr>
+<td>Ver el contorno</td>
+<td>«Un borde delgado en cada tarjeta»</td>
+</tr>
+</tbody>
+</table></div>
+<div class="lab" data-lab="m5"><strong>Mueve la caja</strong></div>
+
+<h3>3. En el celular</h3>
+<p><strong>Responsivo</strong> es que el diseño se acomode a la pantalla. Se recomienda diseñar primero para la pantalla chica y después ampliar.</p>
+<blockquote>
+<p>Haz mi página responsiva. En celular, las tarjetas van una debajo de otra; en computadora, tres por fila.</p>
+</blockquote>
+<h3>4. Revísalo</h3>
+<p>Abre la página en tu navegador y haz la ventana angosta, o ábrela en tu celular cuando la publiques. Comprueba: no hay que deslizar hacia los lados, el texto se lee y los botones se pueden tocar.</p>
+<h2>Ejercicio</h2>
+<ol>
+<li>¿padding, margin o responsivo? Más espacio dentro de la caja; más espacio entre una caja y otra; que se acomode en el celular.</li>
+<li>Acomoda las cajas de tu copia como en tu boceto.</li>
+</ol>
+<div class="lab" data-lab="ej"><strong>Resuélvelo aquí</strong></div>
+
+<h2>Determinación</h2>
+<p>Está resuelto cuando tu página coincide con el boceto en pantalla grande y pequeña.</p>
+<h2>Fuentes</h2>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://developer.mozilla.org/en-US/CSS/box_model">MDN: modelo de caja</a></li>
+<li><a target="_blank" rel="noopener" href="https://web.dev/articles/responsive-web-design-basics">web.dev: diseño responsivo</a></li>
+</ul><div class="pie"><a href="m4.html">← M4</a><a href="m6.html">M6 →</a></div>
+</main><script src="assets/app.js"></script></body></html>

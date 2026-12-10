@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>M4. HTML: contenido y estructura · Practixia</title><link rel="stylesheet" href="assets/estilos.css"></head>
+<body data-m="m4"><header><a href="index.html"><b>Practi<span>x</span>ia</b></a><a href="index.html">Curso de páginas web</a></header>
+<nav class="mod" aria-label="Módulos"><a href="m0.html">M0</a><a href="m1.html">M1</a><a href="m2.html">M2</a><a href="m3.html">M3</a><a href="m4.html" class=on>M4</a><a href="m5.html">M5</a><a href="m6.html">M6</a><a href="m7.html">M7</a><a href="m8.html">M8</a><a href="m9.html">M9</a><a href="m10.html">M10</a><a href="m11.html">M11</a></nav>
+<main>
+<h1>M4. HTML: contenido y estructura</h1>
+<h2>Contexto</h2>
+<p><strong>Actores:</strong> tú y tu IA.</p>
+<p><strong>Dónde ocurre:</strong> en tu maqueta.</p>
+<p><strong>Condiciones existentes:</strong> ya tienes una maqueta que abre en tu navegador.</p>
+<h2>Fundamento</h2>
+<p>Saber cómo se divide una página te permite señalar dónde quieres un cambio. HTML dice <strong>qué es cada cosa</strong>. La apariencia se pone aparte, con CSS (M6).</p>
+<h2>Desarrollo</h2>
+<h3>1. Las partes</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Parte</th>
+<th>Qué contiene</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>header</td>
+<td>Encabezado</td>
+</tr>
+<tr>
+<td>nav</td>
+<td>Menú</td>
+</tr>
+<tr>
+<td>main</td>
+<td>Contenido principal</td>
+</tr>
+<tr>
+<td>section</td>
+<td>Una sección</td>
+</tr>
+<tr>
+<td>article</td>
+<td>Una pieza completa, como una noticia</td>
+</tr>
+<tr>
+<td>aside</td>
+<td>Contenido lateral</td>
+</tr>
+<tr>
+<td>footer</td>
+<td>Pie de página</td>
+</tr>
+</tbody>
+</table></div>
+<h3>2. Las etiquetas</h3>
+<p>Una etiqueta es una marca entre los signos &lt; y &gt;. Casi siempre van en pareja: una abre y otra cierra con una diagonal.</p>
+<pre><code class="language-html">&lt;h1&gt;Taller de zapatos&lt;/h1&gt;
+&lt;p&gt;Zapatos hechos a mano.&lt;/p&gt;
+&lt;img src=&quot;assets/foto.jpg&quot; alt=&quot;Zapato café de piel&quot;&gt;
+&lt;a href=&quot;https://ejemplo.com&quot;&gt;Escríbeme&lt;/a&gt;
+&lt;button&gt;Apartar&lt;/button&gt;
+</code></pre>
+<ul>
+<li><code>h1</code> es el título principal y <code>p</code> un párrafo.</li>
+<li><code>img</code> muestra una imagen. No lleva etiqueta de cierre. <code>alt</code> describe la imagen para quien no puede verla.</li>
+<li><code>a</code> es un enlace: lleva a otra dirección.</li>
+<li><code>button</code> es un botón.</li>
+</ul>
+<div class="lab" data-lab="m4"><strong>Pruébalo</strong></div>
+
+<h3>3. Imagen como archivo o incrustada</h3>
+<ul>
+<li><strong>Como archivo aparte</strong> (en assets): la puedes cambiar sin tocar la página. Es lo usual.</li>
+<li><strong>Incrustada</strong> (dentro del mismo archivo): todo viaja en un solo archivo, pero el archivo pesa más y cambiar la imagen cuesta más.</li>
+</ul>
+<h3>4. Pide que te lo señale</h3>
+<blockquote>
+<p>Muéstrame mi index.html por partes: dime cuál es el encabezado, cuál cada sección y cuál el pie. No cambies nada.</p>
+</blockquote>
+<h2>Ejercicio</h2>
+<ol>
+<li>Escribe un párrafo con su apertura y su cierre. Dentro pon: Mi primera página.</li>
+<li>Agrega a tu copia una imagen y un enlace.</li>
+</ol>
+<div class="lab" data-lab="ej"><strong>Resuélvelo aquí</strong></div>
+
+<h2>Determinación</h2>
+<p>Está resuelto cuando el párrafo abre y cierra bien, la imagen se ve y el enlace abre su destino.</p>
+<h2>Fuentes</h2>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://developer.mozilla.org/en-US/Learn/HTML/Introduction_to_HTML/Document_and_website_structure">MDN: estructura de documentos</a></li>
+<li><a target="_blank" rel="noopener" href="https://web.dev/learn/html/headings-and-sections">web.dev: encabezados y secciones</a></li>
+</ul><div class="pie"><a href="m3.html">← M3</a><a href="m5.html">M5 →</a></div>
+</main><script src="assets/app.js"></script></body></html>
